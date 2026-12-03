@@ -1,8 +1,8 @@
 {
   "_meta": {
     "generatedFrom": "seed",
-    "lastRun": "2026-11-26",
-    "lastSlackTs": "1795061619.639889",
+    "lastRun": "2026-12-03",
+    "lastSlackTs": "1795666701.019239",
     "note": "Hands-off: everything in items[] is live (no pending state). sources[] are crawled weekly for events. The agent rewrites this each Thursday."
   },
   "items": [
@@ -1197,6 +1197,24 @@
       "addedAt": "2026-07-30"
     },
     {
+      "id": "labrie-family-skate",
+      "name": "Labrie Family Skate at Puddle Dock Pond",
+      "cat": "Outdoor ice skating",
+      "catKey": "skate",
+      "env": "out",
+      "lat": 43.0750,
+      "lng": -70.7540,
+      "rating": null,
+      "n": null,
+      "ages": "outdoor pond skating suits all three — a beloved Portsmouth winter tradition",
+      "note": "Walk-up outdoor ice skating on the historic Puddle Dock Pond at Strawbery Banke, 14 Hancock St, Portsmouth (~18 mi). Admission fee; skate rentals on-site. Season runs late Nov–Mar, weather permitting — call 603-422-0600 or check strawberybanke.org/skate before going. Library passes give 50% off.",
+      "url": "https://www.strawberybanke.org/skate",
+      "kind": "place",
+      "status": "active",
+      "source": "web-discovery",
+      "addedAt": "2026-12-03"
+    },
+    {
       "id": "evt-ssc-sensory-hour-2026",
       "name": "Seacoast Science Center — Sensory Friendly Hour",
       "cat": "Event · Sensory-Friendly",
@@ -1220,28 +1238,6 @@
       "note": "Every Sunday 9–10 AM before general public opens — quieter, calmer access to touch tanks and exhibits. Regular SSC admission applies.",
       "url": "https://www.seacoastsciencecenter.org/",
       "addedAt": "2026-06-04"
-    },
-    {
-      "id": "evt-exeter-holiday-craft-fair-2026",
-      "name": "Exeter Holiday Parade Craft Fair",
-      "cat": "Event · Holiday Craft Fair",
-      "catKey": "event",
-      "env": "in",
-      "lat": 42.9808,
-      "lng": -70.9456,
-      "rating": null,
-      "n": null,
-      "kind": "event",
-      "status": "active",
-      "ages": "holiday shopping atmosphere — festive and easy for all three",
-      "ageMin": 0,
-      "ageMax": 12,
-      "start": "2026-11-28",
-      "end": "2026-11-28",
-      "source": "web-discovery",
-      "note": "Annual craft fair raising funds for the Exeter Holiday Parade. Exeter Town Hall, Sat Nov 28, 9am–3pm. 35+ local vendors. Free for shoppers. Walk-up. A great Thanksgiving-weekend outing, ~9 mi from Kensington.",
-      "url": "https://www.thecraftmap.com/fair/exeter-nh-holiday-parade-holiday-craft-fair-2026-exeter-nh",
-      "addedAt": "2026-11-05"
     },
     {
       "id": "evt-candlelight-stroll-2026",
@@ -1598,6 +1594,28 @@
       "note": "Free kids' DIY workshop at Lowe's — build a holiday trolley car to keep. Sat Dec 12, 10am–1pm while supplies last. Walk-in; parent must accompany. At participating Lowe's locations.",
       "url": "https://www.seacoastkidscalendar.com/free-diy-kids-workshops-at-lowes/",
       "addedAt": "2026-11-26"
+    },
+    {
+      "id": "evt-nutcracker-dover-2026",
+      "name": "The Nutcracker — Dover High School",
+      "cat": "Event · Ballet",
+      "catKey": "event",
+      "env": "in",
+      "lat": 43.1963,
+      "lng": -70.8760,
+      "rating": null,
+      "n": null,
+      "kind": "event",
+      "status": "active",
+      "ages": "magical holiday ballet — sweet spot ages 3–12",
+      "ageMin": 3,
+      "ageMax": 12,
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "source": "web-discovery",
+      "note": "Local ballet companies bring The Nutcracker to Dover High School Auditorium (~19 mi). Portsmouth School of Ballet: Sat Dec 5 at 5 PM; Sun Dec 6 at 10 AM & 3 PM. Ballet Theatre of Dover also performs Sat Dec 5 at 2 PM. Tickets sold online and typically at the door — advance purchase recommended to guarantee seats.",
+      "url": "https://www.seacoastkidscalendar.com/calendar/the-nutcracker-presented-by-portsmouth-school-of-ballet/2026-12-06/1/",
+      "addedAt": "2026-12-03"
     }
   ],
   "sources": [
